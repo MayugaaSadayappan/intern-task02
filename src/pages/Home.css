@@ -1,0 +1,134 @@
+/* Container Layout */
+.home-container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+/* Header Box */
+.header-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    padding: 15px 30px;
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+    margin-bottom: 25px;
+}
+
+.logo {
+    color: #1877f2;
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.logout-btn {
+    background-color: #ffeef0;
+    color: #ff4d4f;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+.logout-btn:hover {
+    background-color: #ffd8db;
+}
+
+/* Post Input Box */
+.post-input-box {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+    margin-bottom: 25px;
+}
+
+.post-input-box textarea {
+    width: 100%;
+    height: 100px;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 15px;
+    font-size: 16px;
+    resize: none;
+    box-sizing: border-box;
+    background-color: #f9f9f9;
+    outline: none;
+    transition: border 0.3s;
+}
+
+.post-input-box textarea:focus {
+    border-color: #1877f2;
+    background-color: #fff;
+}
+
+.btn-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 15px;
+}
+
+.publish-btn {
+    background-color: #1877f2;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(24, 119, 242, 0.3);
+    transition: background 0.3s, transform 0.1s;
+}
+
+.publish-btn:hover {
+    background-color: #1565c0;
+    transform: translateY(-1px);
+}
+
+/* Timeline/Posts Section */
+.timeline-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.post-card {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.post-card p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.5;
+    word-break: break-word;
+}
+
+.post-date {
+    font-size: 12px;
+    color: #888;
+    align-self: flex-start;
+}
+
+.no-posts {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 16px;
+    text-align: center;
+    color: #666;
+    font-size: 15px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+}

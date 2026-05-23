@@ -1,0 +1,33 @@
+/* Global Reset and Body Styling */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f0f2f5; /* Intha color thaan full screen background-a light grey-a maathum */
+  min-height: 100vh;
+}
+
+/* Box sizing reset for proper layout widths */
+* {
+  box-sizing: border-box;
+}
+
+/* Optional: Scrollbar-a konjam smooth-a matha */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1; 
+}
+ 
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1; 
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8; 
+}
